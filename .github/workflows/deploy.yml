@@ -1,39 +1,60 @@
+
 name: Publicera Yumomo på GitHub Pages
+
 on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Hämta projektet
+        uses: actions/checkout@v4
+
+      - name: Installera Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Bygg React-versionen
-        run: cd react && npm install && npm run build
-      - name: Bygg Vue-versionen
-        run: cd vue && npm install && npm run build
+
+      - name: Bygg React
+        working-directory: "Yumomo - React och Vue/react"
+        run: |
+          npm install
+          npm run build -- --base=/yumomo/react/
+
+      - name: Bygg Vue
+        working-directory: "Yumomo - React och Vue/vue"
+        run: |
+          npm install
+          npm run build -- --base=/yumomo/vue/
+
       - name: Samla webbsidorna
         run: |
           mkdir -p site/react site/vue
-          cp -R react/dist/. site/react/
-          cp -R vue/dist/. site/vue/
-          cp landing.html site/index.html
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+          cp -R "Yumomo - React och Vue/react/dist/." site/react/
+          cp -R "Yumomo - React och Vue/vue/dist/." site/vue/
+          cp "Yumomo - React och Vue/landing.html" site/index.html
+
+      - name: Konfigurera GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Ladda upp webbplatsen
+        uses: actions/upload-pages-artifact@v3
         with:
           path: ./site
-      - id: deployment
+
+      - name: Publicera webbplatsen
+        id: deployment
         uses: actions/deploy-pages@v4
