@@ -1,0 +1,288 @@
+{
+  "appnamn": "Yumomo",
+  "beskrivning": "Samla recept från olika plattformar och laga mat med en AI-kock.",
+  "ai_kock": {
+    "namn": "Momo",
+    "funktion": "Svara på frågor och guida användaren steg för steg",
+    "röststöd_planerat": true
+  },
+  "recept": [
+    {
+      "id": 1,
+      "namn": "Char siu - kantonesiskt grillat fläsk",
+      "kategori": "Huvudrätt",
+      "portioner": 4,
+      "tid_minuter": 210,
+      "favorit": true,
+      "källa": {
+        "plattform": "The Woks of Life (receptwebbplats)",
+        "länk": "https://thewoksoflife.com/chinese-bbq-pork-cha-siu/"
+      },
+      "ingredienser": [
+        {
+          "namn": "Fläskkarré",
+          "mängd": 700,
+          "enhet": "g"
+        },
+        {
+          "namn": "Hoisinsås",
+          "mängd": 2,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Ljus soja",
+          "mängd": 1,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Shaoxingvin",
+          "mängd": 1,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Strösocker",
+          "mängd": 2,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Honung till glasering",
+          "mängd": 2,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Vitlöksklyftor",
+          "mängd": 2,
+          "enhet": "st"
+        },
+        {
+          "namn": "Five spice",
+          "mängd": 0.5,
+          "enhet": "tsk"
+        },
+        {
+          "namn": "Sesamolja",
+          "mängd": 1,
+          "enhet": "tsk"
+        },
+        {
+          "namn": "Vitpeppar",
+          "mängd": 0.25,
+          "enhet": "tsk"
+        }
+      ],
+      "steg": [
+        "Skär köttet i långa jämntjocka bitar. Finhacka vitlöken.",
+        "Blanda hoisinsås, soja, Shaoxingvin, socker, vitlök, five spice, sesamolja och vitpeppar.",
+        "Vänd köttet i marinaden och låt stå täckt i kylskåp i minst 2 timmar, gärna över natten.",
+        "Värm ugnen till 190 °C. Lägg köttet på ett galler över en plåt med lite vatten i botten.",
+        "Rosta i cirka 35–50 minuter beroende på tjocklek. Vänd under tiden och pensla med honung mot slutet så att ytan blir glansig.",
+        "Kontrollera att fläskköttet är genomlagat med termometer, låt vila några minuter och skär i skivor."
+      ],
+      "ai_tips": "Jag vill ha hjälp med marinering, glasering och hur jag mäter köttets innertemperatur."
+    },
+    {
+      "id": 2,
+      "namn": "Kantonesisk ångad fisk med ingefära",
+      "kategori": "Fiskrätt",
+      "portioner": 2,
+      "tid_minuter": 35,
+      "favorit": false,
+      "källa": {
+        "plattform": "The Woks of Life (receptwebbplats)",
+        "länk": "https://thewoksoflife.com/steamed-whole-fish/"
+      },
+      "ingredienser": [
+        {
+          "namn": "Rensad hel havsabborre",
+          "mängd": 600,
+          "enhet": "g"
+        },
+        {
+          "namn": "Färsk ingefära",
+          "mängd": 35,
+          "enhet": "g"
+        },
+        {
+          "namn": "Salladslök",
+          "mängd": 2,
+          "enhet": "st"
+        },
+        {
+          "namn": "Färsk koriander",
+          "mängd": 6,
+          "enhet": "kvistar"
+        },
+        {
+          "namn": "Ljus soja",
+          "mängd": 3,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Neutral matolja",
+          "mängd": 2,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Strösocker",
+          "mängd": 0.5,
+          "enhet": "tsk"
+        },
+        {
+          "namn": "Vatten till såsen",
+          "mängd": 3,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Vitpeppar",
+          "mängd": 0.25,
+          "enhet": "tsk"
+        }
+      ],
+      "steg": [
+        "Kontrollera att fisken är fjällad och rensad. Torka av den och lägg den på ett värmetåligt fat.",
+        "Skär ingefäran och salladslöken i fina strimlor. Lägg en del under och över fisken.",
+        "Koka upp vatten i en ångkokare och ånga fisken under lock i cirka 12–18 minuter, beroende på tjocklek.",
+        "Blanda ljus soja, vatten och socker. Hetta upp oljan separat och tillsätt resten av ingefäran.",
+        "Kontrollera att fisken är genomlagad, häll försiktigt bort överflödig ångvätska och toppa med koriander, salladslök och vitpeppar.",
+        "Häll över sojasåsen och den varma ingefärsoljan. Servera direkt."
+      ],
+      "ai_tips": "Guida mig i att ångkoka hel fisk säkert utan att den blir torr."
+    },
+    {
+      "id": 3,
+      "namn": "Beef chow fun - stekta risnudlar",
+      "kategori": "Nudelrätt",
+      "portioner": 3,
+      "tid_minuter": 55,
+      "favorit": true,
+      "källa": {
+        "plattform": "The Woks of Life (receptwebbplats)",
+        "länk": "https://thewoksoflife.com/beef-chow-fun-noodles/"
+      },
+      "ingredienser": [
+        {
+          "namn": "Färska breda risnudlar",
+          "mängd": 450,
+          "enhet": "g"
+        },
+        {
+          "namn": "Flankstek i tunna skivor",
+          "mängd": 250,
+          "enhet": "g"
+        },
+        {
+          "namn": "Böngroddar",
+          "mängd": 150,
+          "enhet": "g"
+        },
+        {
+          "namn": "Salladslök",
+          "mängd": 3,
+          "enhet": "st"
+        },
+        {
+          "namn": "Ingefära",
+          "mängd": 15,
+          "enhet": "g"
+        },
+        {
+          "namn": "Ljus soja",
+          "mängd": 2,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Mörk soja",
+          "mängd": 2,
+          "enhet": "tsk"
+        },
+        {
+          "namn": "Ostronsås",
+          "mängd": 2,
+          "enhet": "tsk"
+        },
+        {
+          "namn": "Shaoxingvin",
+          "mängd": 2,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Majsstärkelse",
+          "mängd": 1,
+          "enhet": "tsk"
+        },
+        {
+          "namn": "Neutral wokolja",
+          "mängd": 3,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Sesamolja",
+          "mängd": 0.5,
+          "enhet": "tsk"
+        }
+      ],
+      "steg": [
+        "Blanda köttet med ostronsås, majsstärkelse och en liten skvätt Shaoxingvin. Låt marinera cirka 30 minuter.",
+        "Separera nudlarna försiktigt. Skär salladslök och ingefära och skölj böngroddarna.",
+        "Hetta upp en wok ordentligt med hälften av oljan. Bryn köttet snabbt i omgångar och lägg åt sidan.",
+        "Tillsätt resten av oljan, ingefäran och salladslöken. Woka kort och lägg i nudlarna.",
+        "Häll i ljus och mörk soja, resterande Shaoxingvin och sesamolja. Vänd nudlarna varsamt så att de inte går sönder.",
+        "Lägg tillbaka köttet, tillsätt böngroddarna och woka hastigt tills allt är varmt och nötköttet är genomlagat."
+      ],
+      "ai_tips": "Hjälp mig få wok hei och undvika att risnudlarna fastnar."
+    },
+    {
+      "id": 4,
+      "namn": "Hongkongsk mangopudding",
+      "kategori": "Dessert",
+      "portioner": 6,
+      "tid_minuter": 280,
+      "favorit": false,
+      "källa": {
+        "plattform": "The Woks of Life (receptwebbplats)",
+        "länk": "https://thewoksoflife.com/mango-pudding/"
+      },
+      "ingredienser": [
+        {
+          "namn": "Mogen mango, skalad och tärnad",
+          "mängd": 400,
+          "enhet": "g"
+        },
+        {
+          "namn": "Gelatinpulver",
+          "mängd": 12,
+          "enhet": "g"
+        },
+        {
+          "namn": "Vatten",
+          "mängd": 350,
+          "enhet": "ml"
+        },
+        {
+          "namn": "Strösocker",
+          "mängd": 3,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Sötad kondenserad mjölk",
+          "mängd": 3,
+          "enhet": "msk"
+        },
+        {
+          "namn": "Mango till topping",
+          "mängd": 100,
+          "enhet": "g"
+        }
+      ],
+      "steg": [
+        "Mixa 400 g mango till en slät puré. Sila den vid behov för att få bort fibrer.",
+        "Strö gelatinpulvret över cirka 100 ml av det kalla vattnet och låt svälla enligt anvisningen på förpackningen.",
+        "Värm resterande vatten med sockret försiktigt tills sockret löst sig. Ta från värmen och rör ner det svällda gelatinet tills blandningen är slät.",
+        "Låt vätskan svalna något och vispa sedan försiktigt ihop med mangopurén och den kondenserade mjölken.",
+        "Fördela i sex små formar och kyl i minst fyra timmar tills puddingen har stelnat.",
+        "Toppa med färsk tärnad mango strax före servering."
+      ],
+      "ai_tips": "Hjälp mig få slät mangopudding och använda gelatin utan klumpar."
+    }
+  ]
+}
